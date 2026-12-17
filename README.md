@@ -11,12 +11,9 @@
 **Mata Kuliah:** Akuisisi dan Manajemen
 Data (BIFP-243)
 
-**Dosen Pengampu:** Pak Totok
-
 **Topik Proyek:** Pengolahan Data Transaksi Kunjungan Wisata Bali
 
 ---
-
 ## 1. Deskripsi Proyek
 
 Proyek ini merupakan bagian dari tugas mata kuliah Akuisisi dan Manajemen Data yang berfokus pada proses akuisisi, pembersihan, transformasi, dan penyimpanan data kunjungan wisata Bali.
